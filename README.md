@@ -12,7 +12,7 @@
 - **First Abu Dhabi Bank Misr** — Treasury & ALM | Cairo *(Jul–Aug 2025)*
 - **IdealRatings** — Equity Research | Cairo *(Sep–Nov 2025)*
 - **Giorgio Armani** — EMEA Dubai *(June–Aug 2026)*
-- **KFH** — ALM | Cairo *(Aug –Oct 2026)*
+- **KFH** — ALM | Cairo *(Aug –sept 2026)*
 ---
 
 ## ALM Project Portfolio
@@ -28,27 +28,10 @@ Covering: NII · IRRBB · LCR/NSFR · FTP · Yield Curve · Bond duration/DV01
 
 ---
 
-## Research & Writing
-
-10-article ALM series published via Siena QIB Finance Society.
-Topics span the full ALM framework — balance sheet structure,
-funding mechanics, IRRBB stress testing, NII/EVE measurement,
-NMD behavioural assumptions, FTP, wholesale funding, derivatives,
-Italian sovereign exposure, and four decades of ALM crises.
-2 articles published · 8 in progress.
-
-→ [Siena QIB Finance Society](https://associazionesienaq.wixsite.com/sienaqib)  
-
----
-
 ## Certifications
 
 - Financial Modelling & Valuation Analyst (FMVA) — CFI
 - Capital Markets & Securities Analyst (CMSA) — CFI
-- Commercial Banking & Credit Analyst (CBCA) — CFI
-- Bloomberg & Investment Data Analyst (BIDA) — CFI
-- Market Risk — CFI
-- AI Specialization — CFI
 - Basel III & Financial Regulation — CFI
 - SQL — Coursera
 - Python — Coursera
