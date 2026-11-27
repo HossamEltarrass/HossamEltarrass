@@ -1,7 +1,7 @@
 # Hossam Eltarrass
 
 **BSc Banking & Finance** — Università di Siena  
-**Target:** MSc Economics & Finance — Cattolica Milano / Begamo university (2027)  
+**Target:** MSc Economics & Finance — Cattolica Milano / Bergamo University (2027)  
 **Focus:** ALM · IRRBB · Liquidity Risk
 **Open to:** ALM · IRRBB · Liquidity Risk internships in Italy — 2027
 
@@ -17,13 +17,12 @@
 
 ## ALM Project Portfolio
 
-12-module Python toolkit and 18-section Excel model replicating
-the core outputs of a G-SIB ALM desk.
+Learning portfolio: an 18-section Excel ALM model and Python notebooks
+built on a European G-SIB's public Pillar 3 balance sheet, with simplified
+assumptions. Modelling logic is mine; the Python implementation is AI-assisted.
+Currently under v11 revision (known issues listed in the repo).
 
-Covering: NII · IRRBB · LCR/NSFR · FTP · Yield Curve ·
-NMD Behavioural Assumptions · Capital Forecasting
-
-Calibrated to: Basel III · CRR2 · EBA/GL/2022/14 · BCBS 368
+Covering: NII · IRRBB · LCR/NSFR · FTP · Yield Curve · Bond duration/DV01
 
 → [ALM Python Portfolio](https://github.com/HossamEltarrass/ALM-Python-Portfolio)
 
@@ -65,4 +64,3 @@ English (C1) · Italian (B2) · Arabic (native)
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/hossametarrass) · hossameddin.sherief@gmail.com
--->
